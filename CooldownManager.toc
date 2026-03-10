@@ -1,0 +1,7 @@
+## Interface: 11000
+## Title: Cooldown Manager
+## Notes: Creates custom class UI similar to weakauras. Work in progress
+## Author: Kytrion
+## Version: 0.0.1
+## SavedVariables: CdManager_Save
+CooldownManager.lua
